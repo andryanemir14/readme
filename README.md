@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hai, saya Andryan 👋
+# `> Hai, saya Andryan 👋`
 
 ### Full Stack Developer · Cirebon, Majalengka 🇮🇩
 
@@ -21,7 +21,29 @@ Membangun aplikasi web yang dipakai langsung oleh bisnis: sistem kasir apotek, p
 
 ---
 
-## 🚀 Project yang sudah saya kerjakan
+## 👨‍💻 About
+
+```php
+<?php
+
+class Developer
+{
+    public string $name     = 'Andryan';
+    public string $role     = 'Full Stack Developer';
+    public string $location = 'Cirebon, Majalengka, Indonesia';
+
+    public array $backend   = ['PHP', 'Laravel', 'Node.js', 'REST API'];
+    public array $frontend  = ['React', 'Next.js', 'Blade', 'JavaScript', 'jQuery', 'Bootstrap'];
+    public array $database  = ['PostgreSQL', 'MySQL'];
+    public array $devops    = ['Linux Server', 'aaPanel', 'PHP-FPM', 'SSL'];
+
+    public bool $openToWork = true;
+}
+```
+
+---
+
+## 🚀 Projects
 
 ### 🏥 [POS Apotek: Sekawan Sehat Digital](https://pos.sekawansehatdigital.com/)
 Sistem point of sale dan manajemen apotek multi-outlet yang berjalan di produksi.
@@ -57,7 +79,7 @@ Layanan cloud untuk Patikraja Grup.
 
 ---
 
-## 🛠️ Keahlian
+## 🛠️ Tech Stack
 
 | Area | Teknologi |
 |---|---|
@@ -69,9 +91,19 @@ Layanan cloud untuk Patikraja Grup.
 
 ---
 
-## 📫 Kontak
+## 📊 GitHub Stats
 
-- 🌐 Portofolio: [pos.sekawansehatdigital.com](https://pos.sekawansehatdigital.com/) · [wablas.my.id](https://wablas.my.id) · [ruang-data.my.id](https://ruang-data.my.id)
+<div align="center">
+
+![Stats](https://github-readme-stats.vercel.app/api?username=andryanemir14&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=andryanemir14&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
+
+---
+
+## 📫 Contact
+
 - 📍 Cirebon, Majalengka, Indonesia
 - 💼 Terbuka untuk kerja sama dan project baru
 
