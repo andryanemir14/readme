@@ -52,19 +52,19 @@ class Developer
 
 **Backend**
 
-<img src="https://skillicons.dev/icons?i=php,laravel,nodejs" alt="backend" />
+<a href="#-tech-stack"><img src="https://skillicons.dev/icons?i=php,laravel,nodejs" alt="backend" /></a>
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,js,jquery,bootstrap,html,css" alt="frontend" />
+<a href="#-tech-stack"><img src="https://skillicons.dev/icons?i=react,nextjs,js,jquery,bootstrap,html,css" alt="frontend" /></a>
 
 **Database**
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql" alt="database" />
+<a href="#-tech-stack"><img src="https://skillicons.dev/icons?i=postgres,mysql" alt="database" /></a>
 
 **Tools & Deployment**
 
-<img src="https://skillicons.dev/icons?i=linux,git,github,vscode,nginx" alt="tools" />
+<a href="#-tech-stack"><img src="https://skillicons.dev/icons?i=linux,git,github,vscode,nginx" alt="tools" /></a>
 
 </div>
 
