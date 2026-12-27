@@ -136,8 +136,6 @@ On branch main — ready for new projects and collaboration 🚀
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=andryanemir14&color=0ea5e9&style=for-the-badge)
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="footer" />
 
 </div>
