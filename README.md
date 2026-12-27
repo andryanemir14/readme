@@ -80,17 +80,6 @@ class Developer
 
 ## 🚀 Featured Projects
 
-### 🏥 [POS Apotek: Sekawan Sehat Digital](https://pos.sekawansehatdigital.com/)
-Sistem point of sale dan manajemen apotek multi-outlet yang berjalan di produksi.
-- Transaksi penjualan: resep tunai, penjualan bebas, dan kredit, lengkap dengan cetak struk
-- Penyimpanan transaksi memakai database transaction. Kalau ada langkah yang gagal, semua perubahan dibatalkan (rollback), sehingga data dan stok tetap konsisten
-- Manajemen stok, pembelian, retur, droping antar-outlet, dan stok opname
-- Data member dan pengiriman struk lewat WhatsApp
-- Laporan penjualan, pembelian, pareto, droping, dan absensi
-- Hak akses per peran (role) dan mode baca saja
-
-**Stack:** Laravel 9 · PHP · Blade · jQuery · Bootstrap · DataTables · Grid.js
-
 ### 💬 [WhatsApp Reminder: wablas.my.id](https://wablas.my.id)
 Platform pengiriman pesan WhatsApp untuk bisnis.
 - Blast pesan massal
