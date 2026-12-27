@@ -1,27 +1,30 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Andryan&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer&descSize=22&descAlignY=60&animation=fadeIn" width="100%" alt="header" />
+# `> Hai, saya Andryan 👋`
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Hai%2C+saya+Andryan+%F0%9F%91%8B;Full+Stack+Developer+%7C+Laravel+%26+React;Membangun+sistem+yang+dipakai+bisnis+nyata;Cirebon%2C+Majalengka+%F0%9F%87%AE%F0%9F%87%A9" alt="Typing SVG" />
-</a>
+### Full Stack Developer · Cirebon, Majalengka 🇮🇩
 
-<br/>
+Membangun aplikasi web yang dipakai langsung oleh bisnis: sistem kasir apotek, platform pesan WhatsApp, dan website perusahaan.
 
-![Location](https://img.shields.io/badge/Location-Cirebon%2C%20Majalengka-0ea5e9?style=for-the-badge&logo=googlemaps&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Open%20to%20Work-22c55e?style=for-the-badge&logo=githubsponsors&logoColor=white)
-![Role](https://img.shields.io/badge/Role-Full%20Stack%20Developer-8b5cf6?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 About
 
 ```php
 <?php
-
-namespace Andryan;
 
 class Developer
 {
@@ -34,51 +37,13 @@ class Developer
     public array $database  = ['PostgreSQL', 'MySQL'];
     public array $devops    = ['Linux Server', 'aaPanel', 'PHP-FPM', 'SSL'];
 
-    public string $focus    = 'Membangun aplikasi web yang dipakai langsung oleh bisnis';
     public bool $openToWork = true;
-
-    public function ship(): string
-    {
-        return 'clean code, stable data, happy users';
-    }
 }
 ```
 
 ---
 
-## 🧰 Tech Stack
-
-<div align="center">
-
-**Backend**
-
-<a href="#-tech-stack"><img src="https://skillicons.dev/icons?i=php,laravel,nodejs" alt="backend" /></a>
-
-**Frontend**
-
-<a href="#-tech-stack"><img src="https://skillicons.dev/icons?i=react,nextjs,js,jquery,bootstrap,html,css" alt="frontend" /></a>
-
-**Database**
-
-<a href="#-tech-stack"><img src="https://skillicons.dev/icons?i=postgres,mysql" alt="database" /></a>
-
-**Tools & Deployment**
-
-<a href="#-tech-stack"><img src="https://skillicons.dev/icons?i=linux,git,github,vscode,nginx" alt="tools" /></a>
-
-</div>
-
-| Area | Teknologi |
-|---|---|
-| **Backend** | PHP, Laravel, REST API, Node.js |
-| **Frontend** | React, Next.js, Blade, JavaScript, jQuery, Bootstrap |
-| **Database** | PostgreSQL, MySQL, query dan optimasi laporan |
-| **Integrasi** | WhatsApp gateway, cetak struk, ekspor laporan |
-| **Deployment** | Server Linux, aaPanel, PHP-FPM, domain dan SSL |
-
----
-
-## 🚀 Featured Projects
+## 🚀 Projects
 
 ### 🏥 [POS Apotek: Sekawan Sehat Digital](https://pos.sekawansehatdigital.com/)
 Sistem point of sale dan manajemen apotek multi-outlet yang berjalan di produksi.
@@ -114,28 +79,25 @@ Layanan cloud untuk Patikraja Grup.
 
 ---
 
-## 💻 Currently
+## 🛠️ Tech Stack
 
-```bash
-$ whoami
-andryan — full stack developer
-
-$ cat focus.txt
-Laravel · React · Next.js · Node.js · PostgreSQL
-
-$ git status
-On branch main — ready for new projects and collaboration 🚀
-```
+| Area | Teknologi |
+|---|---|
+| **Backend** | PHP, Laravel, REST API, Node.js |
+| **Frontend** | React, Next.js, Blade, JavaScript, jQuery, Bootstrap |
+| **Database** | PostgreSQL, MySQL, query dan optimasi laporan |
+| **Integrasi** | WhatsApp gateway, cetak struk, ekspor laporan |
+| **Deployment** | Server Linux, aaPanel, PHP-FPM, domain dan SSL |
 
 ---
 
-## 📫 Let's Connect
+## 📫 Contact
 
 - 📍 Cirebon, Majalengka, Indonesia
 - 💼 Terbuka untuk kerja sama dan project baru
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="footer" />
+![Profile Views](https://komarev.com/ghpvc/?username=andryanemir14&color=blue&style=flat-square)
 
 </div>
